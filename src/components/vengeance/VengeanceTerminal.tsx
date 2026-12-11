@@ -32,9 +32,12 @@ export function VengeanceTerminal() {
   const terminalEndRef = useRef<HTMLDivElement | null>(null);
   const matrixCanvasRef = useRef<HTMLCanvasElement | null>(null);
 
-  // Auto scroll to bottom
+  // Auto scroll terminal box to bottom (not the whole page)
   useEffect(() => {
-    terminalEndRef.current?.scrollIntoView({ behavior: "smooth" });
+    const box = terminalEndRef.current?.parentElement;
+    if (box) {
+      box.scrollTop = box.scrollHeight;
+    }
   }, [logs]);
 
   // Matrix digital rain effect (performance optimized with 30fps throttle)
