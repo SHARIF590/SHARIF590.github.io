@@ -120,7 +120,7 @@ export function VengeanceTerminal() {
         outputNode = (
           <div className="space-y-1 text-xs text-neutral-300 font-mono">
             <p className="text-white font-semibold">ABOUT SHARIF:</p>
-            <p>Creative Designer &amp; Web Developer based in Bangladesh.</p>
+            <p>Creative Designer &amp; Web Developer based in Sherpur, Bangladesh.</p>
             <p>Specializes in high-performance frontend interfaces with React 19, custom micro-animations, and Python-powered automation workflows.</p>
           </div>
         );
@@ -129,12 +129,12 @@ export function VengeanceTerminal() {
       case "projects":
         outputNode = (
           <div className="space-y-1.5 text-xs text-neutral-300 font-mono">
-            <p className="text-white font-semibold">FEATURED REPOSITORIES:</p>
-            <p>1. <span className="text-emerald-400 font-bold">Restaurant Website</span> : Mobile-first reservations &amp; menu system.</p>
-            <p>2. <span className="text-emerald-400 font-bold">Design For Agriculture</span> : Farm telemetry &amp; crop analytics dashboard.</p>
-            <p>3. <span className="text-emerald-400 font-bold">Chicken Shop E-commerce</span> : Storefront &amp; automated dispatch logic.</p>
-            <p>4. <span className="text-emerald-400 font-bold">Mining Systems</span> : Telemetry &amp; telemetry monitoring engine.</p>
-            <p>5. <span className="text-emerald-400 font-bold">Downloads Organizer</span> : Automated desktop file organizer.</p>
+            <p className="text-white font-semibold">FEATURED PROJECTS:</p>
+            <p>1. <a href="https://sharif590.github.io/the-wok/" target="_blank" rel="noreferrer" className="text-emerald-400 font-bold underline">The Wok</a> : Premium restaurant site — rotating table hero, menu book, cocktail reel.</p>
+            <p>2. <a href="https://sharif590.github.io/pyaar-salone/" target="_blank" rel="noreferrer" className="text-emerald-400 font-bold underline">PYAAR Gents Parlour &amp; Salon</a> : Salon site with real offers &amp; tap-to-call.</p>
+            <p>3. <a href="https://rag-day-2027.web.app" target="_blank" rel="noreferrer" className="text-emerald-400 font-bold underline">Rag Day 2027</a> : Event platform — activation codes, blue-tick members, chat.</p>
+            <p>4. <a href="https://github.com/SHARIF590/downloads-organizer" target="_blank" rel="noreferrer" className="text-emerald-400 font-bold underline">Downloads Organizer</a> : Automated desktop file organizer.</p>
+            <p>5. <a href="https://sharif590.github.io/" target="_blank" rel="noreferrer" className="text-emerald-400 font-bold underline">Portfolio Website</a> : This site — React, TypeScript, GitHub Actions.</p>
           </div>
         );
         break;
@@ -154,6 +154,8 @@ export function VengeanceTerminal() {
         outputNode = (
           <div className="space-y-1 text-xs text-neutral-300 font-mono">
             <p className="text-white font-semibold">DIRECT COMMUNICATIONS:</p>
+            <p>Email: <a href="mailto:workwithsharif.dev@gmail.com" className="text-emerald-400 underline">workwithsharif.dev@gmail.com</a></p>
+            <p>WhatsApp: <a href="https://wa.me/8801843274105" target="_blank" rel="noreferrer" className="text-emerald-400 underline">+880 1843-274105</a></p>
             <p>GitHub: <a href="https://github.com/SHARIF590" target="_blank" rel="noreferrer" className="text-emerald-400 underline">github.com/SHARIF590</a></p>
             <p>Response Time: Within 24 hours.</p>
           </div>
