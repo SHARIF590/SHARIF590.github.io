@@ -1,10 +1,10 @@
 import { ExternalLink, ArrowUpRight, Code2 } from "lucide-react";
 import { Skiper3DCard } from "@/components/skiper/Skiper3DCard";
-import workImg1 from "@/assets/portfolio/work-img-1.png";
-import projectPyaar from "@/assets/portfolio/project-pyaar.jpg";
-import workImg3 from "@/assets/portfolio/work-img-3.png";
-import workImg4 from "@/assets/portfolio/work-img-4.png";
-import workImg5 from "@/assets/portfolio/work-img-5.png";
+import shotWok from "@/assets/portfolio/shot-wok.jpg";
+import shotPyaar from "@/assets/portfolio/shot-pyaar.jpg";
+import shotRagday from "@/assets/portfolio/shot-ragday.jpg";
+import shotDownloads from "@/assets/portfolio/shot-downloads.jpg";
+import shotPortfolio from "@/assets/portfolio/shot-portfolio.jpg";
 
 function GithubIcon({ className = "h-4 w-4" }: { className?: string }) {
   return (
@@ -21,7 +21,7 @@ const projects = [
     description:
       "Premium one-page restaurant website with a rotating dinner table hero, set-your-own-table ordering, a menu book and a cocktail reel. Built with HTML, CSS and JavaScript.",
     tags: ["HTML", "CSS", "JavaScript", "UI Design"],
-    image: workImg1,
+    image: shotWok,
     githubUrl: "https://github.com/SHARIF590/the-wok",
     liveUrl: "https://sharif590.github.io/the-wok/",
   },
@@ -31,7 +31,7 @@ const projects = [
     description:
       "Website for a Sherpur gents parlour — black and gold theme, real services and student offers, tap-to-call and a photo gallery. Mobile-first.",
     tags: ["HTML", "CSS", "JavaScript", "Local Business"],
-    image: projectPyaar,
+    image: shotPyaar,
     githubUrl: "https://github.com/SHARIF590/pyaar-salone",
     liveUrl: "https://sharif590.github.io/pyaar-salone/",
   },
@@ -41,7 +41,7 @@ const projects = [
     description:
       "Event website for SSC Batch 2027 — registration with activation codes, blue-tick paid members, profiles, fund tracker and member chat on Firebase.",
     tags: ["JavaScript", "Firebase", "Firestore", "Realtime Chat"],
-    image: workImg3,
+    image: shotRagday,
     githubUrl: "",
     liveUrl: "https://rag-day-2027.web.app",
   },
@@ -51,7 +51,7 @@ const projects = [
     description:
       "Lightweight, automated desktop workflow utility that auto-categorizes and sorts incoming downloads, documents, and media with zero dependencies.",
     tags: ["Python", "Automation", "Workflow", "CLI"],
-    image: workImg5,
+    image: shotDownloads,
     githubUrl: "https://github.com/SHARIF590/downloads-organizer",
     liveUrl: "https://github.com/SHARIF590/downloads-organizer",
   },
@@ -61,7 +61,7 @@ const projects = [
     description:
       "This portfolio — React and TypeScript with Tailwind CSS, 3D project cards, a terminal section and a working contact form. Deployed with GitHub Actions.",
     tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
-    image: workImg4,
+    image: shotPortfolio,
     githubUrl: "https://github.com/SHARIF590/SHARIF590.github.io",
     liveUrl: "https://sharif590.github.io/",
   },
