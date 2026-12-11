@@ -8,6 +8,7 @@ import {
   ShieldCheck,
   MapPin,
   Phone,
+  MessageCircle,
   AlertCircle,
 } from "lucide-react";
 
@@ -114,7 +115,7 @@ export function ContactSection() {
 
             {/* Phone */}
             <a
-              href="tel:+8801234567890"
+              href="tel:+8801843274105"
               className="group rounded-xl border border-white/10 bg-[#121212] p-5 flex items-start gap-4 hover:border-emerald-500/30 transition-colors duration-150"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/10 bg-[#0A0A0A] text-emerald-400 shrink-0">
@@ -125,7 +126,27 @@ export function ContactSection() {
                   Phone number
                 </p>
                 <p className="text-sm font-medium text-white mt-1 group-hover:text-emerald-400 transition-colors">
-                  +880 1234567890
+                  +880 1843-274105
+                </p>
+              </div>
+            </a>
+
+            {/* WhatsApp */}
+            <a
+              href="https://wa.me/8801843274105"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-xl border border-white/10 bg-[#121212] p-5 flex items-start gap-4 hover:border-emerald-500/30 transition-colors duration-150"
+            >
+              <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/10 bg-[#0A0A0A] text-emerald-400 shrink-0">
+                <MessageCircle className="h-5 w-5" />
+              </div>
+              <div>
+                <p className="text-xs font-mono uppercase text-neutral-500 tracking-wider">
+                  WhatsApp
+                </p>
+                <p className="text-sm font-medium text-white mt-1 group-hover:text-emerald-400 transition-colors">
+                  +880 1843-274105
                 </p>
               </div>
             </a>
@@ -145,7 +166,7 @@ export function ContactSection() {
                   Location
                 </p>
                 <p className="text-sm font-medium text-white mt-1 group-hover:text-emerald-400 transition-colors">
-                  Bangladesh
+                  Sherpur, Bangladesh
                 </p>
               </div>
             </a>

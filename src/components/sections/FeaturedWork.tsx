@@ -1,7 +1,7 @@
 import { ExternalLink, ArrowUpRight, Code2 } from "lucide-react";
 import { Skiper3DCard } from "@/components/skiper/Skiper3DCard";
 import workImg1 from "@/assets/portfolio/work-img-1.png";
-import workImg2 from "@/assets/portfolio/work-img-2.png";
+import projectPyaar from "@/assets/portfolio/project-pyaar.jpg";
 import workImg3 from "@/assets/portfolio/work-img-3.png";
 import workImg4 from "@/assets/portfolio/work-img-4.png";
 import workImg5 from "@/assets/portfolio/work-img-5.png";
@@ -17,46 +17,36 @@ function GithubIcon({ className = "h-4 w-4" }: { className?: string }) {
 const projects = [
   {
     number: "01",
-    title: "Restaurant Website",
+    title: "The Wok — Chinese Kitchen & Cocktail Bar",
     description:
-      "Professional website for a restaurant company, featuring online reservations, menu showcase, and responsive mobile-first design using HTML, CSS, JavaScript, and Figma.",
-    tags: ["HTML", "CSS", "JavaScript", "Figma"],
+      "Premium one-page restaurant website with a rotating dinner table hero, set-your-own-table ordering, a menu book and a cocktail reel. Built with HTML, CSS and JavaScript.",
+    tags: ["HTML", "CSS", "JavaScript", "UI Design"],
     image: workImg1,
-    githubUrl: "https://github.com/SHARIF590",
-    liveUrl: "#",
+    githubUrl: "https://github.com/SHARIF590/the-wok",
+    liveUrl: "https://sharif590.github.io/the-wok/",
   },
   {
     number: "02",
-    title: "Design For Agriculture",
+    title: "PYAAR Gents Parlour & Salon",
     description:
-      "A modern agricultural platform featuring data-driven dashboards, crop analytics, and a clean, intuitive interface designed for farming businesses.",
-    tags: ["React", "Tailwind CSS", "Database", "Gsap"],
-    image: workImg2,
-    githubUrl: "https://github.com/SHARIF590",
-    liveUrl: "#",
+      "Website for a Sherpur gents parlour — black and gold theme, real services and student offers, tap-to-call and a photo gallery. Mobile-first.",
+    tags: ["HTML", "CSS", "JavaScript", "Local Business"],
+    image: projectPyaar,
+    githubUrl: "https://github.com/SHARIF590/pyaar-salone",
+    liveUrl: "https://sharif590.github.io/pyaar-salone/",
   },
   {
     number: "03",
-    title: "Chicken Shop Website",
+    title: "Rag Day 2027 — অভ্যুদয় ২৭",
     description:
-      "E-commerce storefront for a local chicken shop with product listings, shopping cart integration, and automated order dispatch system.",
-    tags: ["JavaScript", "CSS", "Responsive", "UI/UX"],
+      "Event website for SSC Batch 2027 — registration with activation codes, blue-tick paid members, profiles, fund tracker and member chat on Firebase.",
+    tags: ["JavaScript", "Firebase", "Firestore", "Realtime Chat"],
     image: workImg3,
-    githubUrl: "https://github.com/SHARIF590",
-    liveUrl: "#",
+    githubUrl: "",
+    liveUrl: "https://rag-day-2027.web.app",
   },
   {
     number: "04",
-    title: "Complete Systems For Mining",
-    description:
-      "Full-stack operational system for mining operations, featuring real-time telemetry dashboards, worker management, and automated reporting pipelines.",
-    tags: ["Python", "C#", "PostgreSQL", "Automation"],
-    image: workImg4,
-    githubUrl: "https://github.com/SHARIF590",
-    liveUrl: "#",
-  },
-  {
-    number: "05",
     title: "Downloads Organizer Utility",
     description:
       "Lightweight, automated desktop workflow utility that auto-categorizes and sorts incoming downloads, documents, and media with zero dependencies.",
@@ -64,6 +54,16 @@ const projects = [
     image: workImg5,
     githubUrl: "https://github.com/SHARIF590/downloads-organizer",
     liveUrl: "https://github.com/SHARIF590/downloads-organizer",
+  },
+  {
+    number: "05",
+    title: "Portfolio Website",
+    description:
+      "This portfolio — React and TypeScript with Tailwind CSS, 3D project cards, a terminal section and a working contact form. Deployed with GitHub Actions.",
+    tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+    image: workImg4,
+    githubUrl: "https://github.com/SHARIF590/SHARIF590.github.io",
+    liveUrl: "https://sharif590.github.io/",
   },
 ];
 
@@ -185,20 +185,24 @@ export function FeaturedWork() {
                     <div className="flex items-center gap-4">
                       <a
                         href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-xs font-semibold text-black hover:bg-neutral-200 transition-all duration-200 hover:scale-105"
                       >
                         <span>View Project</span>
                         <ExternalLink className="h-3.5 w-3.5" />
                       </a>
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-5 py-2.5 text-xs font-semibold text-neutral-300 hover:text-white hover:border-white/30 transition-all duration-200"
-                      >
-                        <GithubIcon className="h-3.5 w-3.5" />
-                        <span>Source Code</span>
-                      </a>
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-5 py-2.5 text-xs font-semibold text-neutral-300 hover:text-white hover:border-white/30 transition-all duration-200"
+                        >
+                          <GithubIcon className="h-3.5 w-3.5" />
+                          <span>Source Code</span>
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>
