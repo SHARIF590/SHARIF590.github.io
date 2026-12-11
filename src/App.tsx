@@ -6,7 +6,7 @@ import { FeaturedWork } from "@/components/sections/FeaturedWork";
 import { SkiperSpotlightGrid } from "@/components/skiper/SkiperSpotlightGrid";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { VengeanceTerminal } from "@/components/vengeance/VengeanceTerminal";
-import { TestimonialsMarquee } from "@/components/sections/TestimonialsMarquee";
+import { ProjectHighlights } from "@/components/sections/ProjectHighlights";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { Footer } from "@/components/layout/Footer";
 import { CustomCursor } from "@/components/ui/CustomCursor";
@@ -30,7 +30,7 @@ export default function App() {
         <SkiperSpotlightGrid />
         <SkillsSection />
         <VengeanceTerminal />
-        <TestimonialsMarquee />
+        <ProjectHighlights />
         <ContactSection />
       </main>
       <Footer />
